@@ -19,7 +19,3 @@
   <img width="48" height="48" src="https://img.icons8.com/color/48/git.png" alt="git"/>
   <img width="48" height="48" src="https://img.icons8.com/3d-fluency/94/github-logo.png" alt="github-logo"/>
 </div>
-
-<h2 align='right'>راه های ارتباطی</h2>
-
-[rhmanimohammad37@gmail.com](rhmanimohammad37@gmail.com)
