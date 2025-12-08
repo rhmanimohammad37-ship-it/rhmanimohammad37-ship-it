@@ -22,4 +22,4 @@
 
 <h2 align='right'>راه های ارتباطی</h2>
 
-<a href='rhmanimohammad37@gmail.com' target='blank'>rhmanimohammad37@gmail.com</a>
+<a href='rhmanimohammad37@gmail.com'>rhmanimohammad37@gmail.com</a>
