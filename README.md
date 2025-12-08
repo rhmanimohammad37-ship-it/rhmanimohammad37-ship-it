@@ -4,7 +4,7 @@
 <br/>
 <br/>
 <h2 style='text-align: center;' align='center'>سلام من محمد رحمانی هستم</h2>
-<h3 style='text-align: center;' align='center'>عاشق تکنولوژی❤️فرانت اند دولوپر🖥️<h3>
+<h3 style='text-align: center;' align='center'>عاشق تکنولوژی❤️و فرانت اند دولوپر🖥️<h3>
 <br/>
 <br/>
 
